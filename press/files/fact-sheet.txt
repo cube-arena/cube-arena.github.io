@@ -1,0 +1,18 @@
+CUBE ARENA - FACT SHEET
+
+One line: A fun first-person arena fighter to play with or against your friends.
+
+Developer & publisher: Aleksei Farshatov (independent)
+Genre: First-person arena fighter, party game
+Release date: To be announced. Free beta out now on Steam.
+Platforms: PC: Windows, macOS (Steam). VR headsets play in the same match.
+Players: Online team matches (2v2, 3v3) and deathmatch; bots fill empty spots; play against bots alone.
+Controls: Keyboard + mouse, gamepad, VR
+Languages: English, Russian, Spanish
+Price: To be announced
+
+Steam: https://store.steampowered.com/app/3019350/Cube_Arena/
+Discord: https://discord.gg/7Qdq5RKE3k
+Website + press kit: https://cube-arena.github.io/press/
+
+Streaming and monetizing videos of Cube Arena is allowed on any platform.
