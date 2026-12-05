@@ -4,7 +4,7 @@ One line: A fun first-person arena fighter to play with or against your friends.
 
 Developer & publisher: Aleksei Farshatov (independent)
 Genre: First-person arena fighter, party game
-Release date: To be announced. Free beta out now on Steam.
+Release date: To be announced. Free demo out now on Steam.
 Platforms: PC: Windows, macOS (Steam). VR headsets play in the same match.
 Players: Online team matches (2v2, 3v3) and deathmatch; bots fill empty spots; play against bots alone.
 Controls: Keyboard + mouse, gamepad, VR
