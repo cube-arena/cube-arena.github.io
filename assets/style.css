@@ -130,7 +130,7 @@ section { padding: 80px 0; }
   border: 3px solid #000; box-shadow: 0 0 0 2px var(--night-3), 0 24px 60px rgba(0, 0, 0, 0.5);
   background: #000;
 }
-.video-frame video { width: 100%; aspect-ratio: 16 / 9; }
+.video-frame video, .video-frame iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; display: block; }
 .trailer { margin-top: 28px; }
 
 /* Features */
@@ -198,6 +198,7 @@ section { padding: 80px 0; }
 }
 .cta::before { content: ""; position: absolute; inset: 0; background: rgba(18, 10, 46, 0.82); }
 .cta .wrap { position: relative; }
+.cta .buttons { justify-content: center; }
 .cta h2 { font-size: clamp(28px, 5vw, 48px); }
 .steam-widget { max-width: 646px; margin: 28px auto 0; }
 .steam-widget iframe { width: 100%; height: 190px; border: 0; }
@@ -213,10 +214,14 @@ footer .copy { margin-left: auto; }
 /* Press kit */
 .press-head { padding: 56px 0 24px; border-bottom: 1px solid var(--line); }
 .press-head h1 { font-size: clamp(30px, 5vw, 48px); margin: 0 0 8px; color: var(--orange); text-transform: uppercase; }
-.press-grid { display: grid; grid-template-columns: 340px 1fr; gap: 48px; padding: 48px 0; }
+.press-grid { display: grid; grid-template-columns: 340px 1fr; gap: 48px; padding-top: 48px; padding-bottom: 48px; }
 @media (max-width: 900px) { .press-grid { grid-template-columns: 1fr; } }
-.facts { background: var(--night-2); border: 2px solid var(--line); border-radius: var(--radius); padding: 22px; align-self: start; position: sticky; top: 84px; }
-@media (max-width: 900px) { .facts { position: static; } }
+.facts {
+  background: var(--night-2); border: 2px solid var(--line); border-radius: var(--radius); padding: 22px;
+  align-self: start; position: sticky; top: 84px;
+  max-height: calc(100vh - 104px); overflow-y: auto; overscroll-behavior: contain;
+}
+@media (max-width: 900px) { .facts { position: static; max-height: none; } }
 .facts dl { margin: 0; }
 .facts dt { font-family: var(--pixel); font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-top: 14px; }
 .facts dt:first-child { margin-top: 0; }
